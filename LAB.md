@@ -37,6 +37,8 @@ az login
 ./setup.sh
 ```
 
+Run it **without** `sudo`.
+
 **Check.** The resource group `rg-monitor-alerts` exists with a storage account whose name starts with `stmon`, and a container `receipts`. In the portal: **Storage account > Monitoring > Metrics**, metric `Transactions`, aggregation `Sum`.
 
 > **Predict** Nobody uses the account. What does the graph show? What will it show when 300 requests arrive in one minute?
